@@ -20,7 +20,7 @@ I build small tools that make AI less forgetful and apps less boring. Now buildi
 - 📸 **[LazyRoom](https://github.com/adit-0132/LazyRoom)** - Photo editor with an MCP server, CLI and Python SDK, plus a desktop app for the humans
 - 🛍️ **[Shelf Studio](https://github.com/adit-0132/shelf-studio)** - Product shots and listing copy through your Codex login. Zero npm dependencies
 - 🧭 **[copilot-router](https://github.com/adit-0132/copilot-router)** - Sends each Copilot query to the cheapest model that can do the job. Your AI credits send their regards
-- 📚 **[TDS Insight Engine](https://github.com/adit-0132/tds-virtual-rag)** - Ask an IIT Madras course anything, in text or images
+- 📚 **[TDS Insight Engine](https://github.com/adit-0132/tds-virtual-rag)** - RAG-based Q&A for an IIT Madras course, in text or images
 
 ### R & Open Source
 
@@ -34,7 +34,7 @@ I build small tools that make AI less forgetful and apps less boring. Now buildi
 
 - 🔑 **[git-commit-security-auditor](https://github.com/adit-0132/git-commit-security-auditor)** - Finds the API key you committed before someone else does
 - 🛡️ **[GitHub Guardian](https://github.com/adit-0132/Github-Guardian-Portal)** - Checks GitHub Actions workflows for security risks (team project)
-- 🏛️ **[foa-pipeline](https://github.com/adit-0132/foa-pipeline)** - US research grant announcements, minus the reading
+- 🏛️ **[foa-pipeline](https://github.com/adit-0132/foa-pipeline)** - Rule-based tagging for US research grant announcements, minus the reading
 
 ### Just for Fun
 
