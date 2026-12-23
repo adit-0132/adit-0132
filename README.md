@@ -64,7 +64,7 @@ I build small tools that make AI less forgetful and apps less boring. Now buildi
 
 ## Connect
 
-[![Website](https://img.shields.io/badge/-adityabansal.dev-FF5722?style=flat-square)](https://adityabansal.dev) [![X](https://img.shields.io/badge/-adityabans1342-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/adityabans1342) [![LinkedIn](https://img.shields.io/badge/-Aditya_Bansal-0077B5?style=flat-square)](https://linkedin.com/in/aditya-bansal-jiit) [![Telegram](https://img.shields.io/badge/-adi0132-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/adi0132)
+[![Website](https://img.shields.io/badge/-adityabansal.dev-FF5722?style=flat-square)](https://adityabansal.dev) [![X](https://img.shields.io/badge/-adityabans1342-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/adityabans1342) [![LinkedIn](https://img.shields.io/badge/-Aditya_Bansal-0077B5?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIgOGg0LjV2MTRIMnpNNC4yNSAxLjVhMi42IDIuNiAwIDEgMSAwIDUuMiAyLjYgMi42IDAgMCAxIDAtNS4yek05IDhoNC4zdjEuOWMuNy0xLjIgMi4yLTIuMyA0LjMtMi4zIDQuNCAwIDUuNCAyLjggNS40IDYuNlYyMmgtNC41di02LjljMC0xLjctLjEtMy43LTIuMy0zLjdzLTIuNyAxLjgtMi43IDMuNnY3SDl6Ii8%2BPC9zdmc%2B)](https://linkedin.com/in/aditya-bansal-jiit) [![Telegram](https://img.shields.io/badge/-adi0132-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/adi0132)
 
 ---
 
