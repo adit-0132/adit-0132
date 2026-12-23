@@ -4,8 +4,6 @@
 
 I build small tools that make AI less forgetful and apps less boring. Now building **babelrd**, funded by the **[R Consortium](https://adityabansal.dev/rconsortium-grant)**.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white) ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square) ![MCP](https://img.shields.io/badge/-MCP-6E56CF?style=flat-square)
-
 ## Start Here
 
 - 🧳 **[Context Porter](https://adityabansal.dev/projects/context-porter)** - Hit the chat limit? Carry on in ChatGPT, Claude, Gemini or Grok ([Chrome Web Store](https://chromewebstore.google.com/detail/eeijogjkipjihfdkapijankhflinbdlm))
