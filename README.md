@@ -25,7 +25,7 @@ I build small tools that make AI less forgetful and apps less boring. Now buildi
 ### R & Open Source
 
 - 🌍 **[rdlocal](https://github.com/adit-0132/rdlocal)** - Translated R help pages where dates and versions stay live ([the GSoC story](https://adityabansal.dev/gsoc))
-- 🤝 **[babelrd](https://adityabansal.dev/rconsortium-grant)** - Machines draft the translations, people get the last word (in progress)
+- 🤝 **[babelrd](https://adityabansal.dev/rconsortium-grant)** - Machines draft the translations, people get the last word (in progress, [read the proposal](https://adit-0132.github.io/multilingual-docs/isc-proposal/isc-proposal.html))
 - ⏳ **[multilingual-docs](https://github.com/adit-0132/multilingual-docs)** - A tiny R package whose help page counts down to its own deadline
 - 📊 **[RobStatTM-py](https://github.com/adit-0132/RobStatTM-py)** - Robust statistics from R, callable in Python. Outliers hate this one trick
 - 🦋 **[Wildlife Spotter](https://github.com/adit-0132/ecotourism-tests)** - Where and when to find manta rays and glowworms in Australia ([open it](https://adit018.shinyapps.io/ecotourism-tests/))
